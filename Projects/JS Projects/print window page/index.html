@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Window Page Print</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <p>Click the button to print this page</p>
+        <button class="btn">Print this page</button>
+    </div>
+
+
+
+
+
+    <script>
+        let btn = document.querySelector(".btn");
+
+        btn.addEventListener("click", () => {
+            window.print();
+        })
+
+    </script>
+
+</body>
+
+</html>

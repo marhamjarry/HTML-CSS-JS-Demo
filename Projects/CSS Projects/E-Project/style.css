@@ -1,0 +1,478 @@
+* {
+    padding: 0;
+    margin: 0%;
+    box-sizing: border-box;
+    font-family: 'Poppins', 'Roboto', 'Merriweather', sans-serif;
+}
+
+button,
+.btn {
+    font-family: 'Poppins', 'Roboto', sans-serif;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+h1,
+h2,
+h3,
+h4,
+h5 {
+    font-family: 'Merriweather', serif;
+}
+
+p,
+span,
+a {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Main section  */
+
+.main-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(13, 27, 42, 0.6);
+    z-index: 1;
+}
+
+.main-section .discription,
+.main-section {
+    z-index: 2;
+}
+
+.img-slider {
+    z-index: 1;
+}
+
+.main-section {
+    position: relative;
+    color: #fff;
+    width: 100%;
+    min-height: 90vh;
+    background-image: url('img-east/taj.webp');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    transition: all 4s linear;
+    animation: bAnimation 11s linear infinite;
+}
+
+.discription {
+    position: absolute;
+    top: 50%;
+    left: 5%;
+    transform: translateY(-50%);
+    background-color: rgba(195, 183, 183, 0.351);
+    border-radius: 10px;
+    padding: 20px;
+    max-width: 90%;
+    width: 700px;
+}
+
+.discription span {
+    font-weight: 700;
+    font-size: 20px;
+    text-transform: uppercase;
+    color: #d69e34;
+}
+
+.discription h1 {
+    text-transform: uppercase;
+    font-size: 2.5rem;
+    margin: 10px 0;
+}
+
+.discription p {
+    max-width: 100%;
+    line-height: 1.5;
+    color: #fff;
+}
+
+.nav1-btn {
+    background-color: #d69e34;
+    color: #fff;
+    padding: 10px;
+    text-decoration: none;
+    outline: none;
+    border: 1px solid white;
+    margin-top: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.nav1-btn :hover {
+    background-color: #fff;
+    color: #fff;
+}
+
+.img-slider {
+    width: 90%;
+    max-width: 420px;
+    position: absolute;
+    top: 70%;
+    right: 5%;
+    transform: translateY(-50%);
+    padding: 5px;
+    overflow: hidden;
+}
+
+.img-container {
+    display: flex;
+    gap: 15px;
+    transition: all 4s linear;
+    animation: imganime 11s linear infinite;
+}
+
+.img-container img {
+    width: 200px;
+    height: 250px;
+    object-fit: cover;
+    object-position: center;
+    border: 2px solid #fff;
+    border-radius: 20px;
+}
+
+@keyframes imganime {
+    0% {
+        transform: translateX(0);
+    }
+    5% {
+        transform: translateX(0);
+    }
+    10% {
+        transform: translateX(0);
+    }
+    15% {
+        transform: translateX(0);
+    }
+    20% {
+        transform: translateX(-220px);
+    }
+    25% {
+        transform: translateX(-220px);
+    }
+    30% {
+        transform: translateX(-220px);
+    }
+    35% {
+        transform: translateX(-220px);
+    }
+    40% {
+        transform: translateX(-220px);
+    }
+    45% {
+        transform: translateX(-220px);
+    }
+    50% {
+        transform: translateX(-440px);
+    }
+    55% {
+        transform: translateX(-440px);
+    }
+    60% {
+        transform: translateX(-440px);
+    }
+    65% {
+        transform: translateX(-440px);
+    }
+    70% {
+        transform: translateX(-440px);
+    }
+    75% {
+        transform: translateX(-650px);
+    }
+    80% {
+        transform: translateX(-650px);
+    }
+    85% {
+        transform: translateX(-650px);
+    }
+    90% {
+        transform: translateX(-650px);
+    }
+    95% {
+        transform: translateX(-650px);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
+
+@keyframes bAnimation {
+    0% {
+        background-image: url('img-east/taj.webp');
+    }
+    5% {
+        background-image: url('img-east/taj.webp');
+    }
+    10% {
+        background-image: url('img-east/taj.webp');
+    }
+    15% {
+        background-image: url('img-east/taj.webp');
+    }
+    20% {
+        background-image: url('img-south/Pyramids.jpg');
+    }
+    25% {
+        background-image: url('img-south/Pyramids.jpg');
+    }
+    30% {
+        background-image: url('img-south/Pyramids.jpg');
+    }
+    35% {
+        background-image: url('img-south/Pyramids.jpg');
+    }
+    40% {
+        background-image: url('img-south/Pyramids.jpg');
+    }
+    45% {
+        background-image: url('img-south/Pyramids.jpg');
+    }
+    50% {
+        background-image: url('img-east/wall.webp');
+    }
+    55% {
+        background-image: url('img-east/wall.webp');
+    }
+    60% {
+        background-image: url('img-east/wall.webp');
+    }
+    65% {
+        background-image: url('img-east/wall.webp');
+    }
+    70% {
+        background-image: url('img-east/wall.webp');
+    }
+    75% {
+        background-image: url('img-north/Colosseum.webp');
+    }
+    80% {
+        background-image: url('img-north/Colosseum.webp');
+    }
+    85% {
+        background-image: url('img-north/Colosseum.webp');
+    }
+    90% {
+        background-image: url('img-north/Colosseum.webp');
+    }
+    95% {
+        background-image: url('img-north/Colosseum.webp');
+    }
+    100% {
+        background-image: url('img-east/taj.webp');
+    }
+}
+
+/* Main section  */
+
+/* Gallery Section */
+
+.heading {
+    margin: 20px 0 10px 0;
+    text-align: center;
+}
+
+.heading h1 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #d69e34;
+}
+
+.heading h5 {
+    font-size: 1.2rem;
+    color: gray;
+    margin-top: 10px;
+}
+
+.gallery-slider {
+    padding: 20px 0 40px 0;
+    width: 100%;
+    overflow: hidden;
+}
+
+.swiper {
+    width: 100%;
+    height: 500px;
+    padding: 30px 10px 60px;
+}
+
+.swiper-wrapper {
+    display: flex;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.swiper-slide {
+    background-position: center;
+    background-size: cover;
+    width: 280px;
+    height: 420px;
+    /* width: 250px;
+           height: 500px; */
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.swiper-slide img {
+    display: block;
+    width: 100%;
+    /* height: 500px; */
+    height: 320px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.swiper-slide:hover img {
+    transform: scale(1.05);
+}
+
+.slide-content {
+    padding: 20px;
+    background: rgb(5, 29, 54);
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex-grow: 1;
+}
+
+.slide-content h3 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #fff;
+    text-align: center;
+}
+
+.slide-content p {
+    font-size: 14px;
+    color: #fff;
+    margin: 0;
+    text-align: center;
+}
+
+.swiper-pagination {
+    bottom: 20px !important;
+}
+
+.swiper-pagination-bullet {
+    width: 12px;
+    height: 12px;
+    background: rgb(5, 29, 54);
+    opacity: 0.5;
+    transition: all 0.3s ease;
+}
+
+.swiper-pagination-bullet-active {
+    opacity: 1;
+    transform: scale(1.2);
+}
+
+/* geller section ended  */
+
+@media (max-width: 1200px) {
+    .discription h1 {
+        font-size: 2.2rem;
+    }
+}
+
+@media (max-width: 992px) {
+    .discription {
+        width: 400px;
+    }
+    .discription h1 {
+        font-size: 2rem;
+    }
+    .img-container img {
+        width: 180px;
+        height: 220px;
+    }
+}
+
+@media (max-width: 768px) {
+    .main-section {
+        min-height: 70vh;
+    }
+    .discription {
+        position: relative;
+        top: 0;
+        left: 0;
+        transform: none;
+        width: 90%;
+        margin: 30px auto;
+        text-align: center;
+    }
+    .img-slider {
+        position: relative;
+        top: 0;
+        right: 0;
+        transform: none;
+        margin: 0 auto 30px;
+    }
+    .heading h1 {
+        font-size: 2rem;
+    }
+    .heading h5 {
+        font-size: 1rem;
+    }
+
+    @keyframes imganime {
+        0% {
+            transform: translateX(0);
+        }
+        20% {
+            transform: translateX(-195px);
+        }
+        50% {
+            transform: translateX(-390px);
+        }
+        75% {
+            transform: translateX(-585px);
+        }
+        100% {
+            transform: translateX(0);
+        }
+    }
+}
+@media (max-width: 576px) {
+    .discription {
+        padding: 15px;
+    }
+    .discription h1 {
+        font-size: 1.8rem;
+    }
+    .discription p {
+        font-size: 0.9rem;
+    }
+    .img-container img {
+        width: 150px;
+        height: 180px;
+    }
+    @keyframes imganime {
+        0% {
+            transform: translateX(0);
+        }
+        20% {
+            transform: translateX(-165px);
+        }
+        50% {
+            transform: translateX(-330px);
+        }
+        75% {
+            transform: translateX(-495px);
+        }
+        100% {
+            transform: translateX(0);
+        }
+    }
+}

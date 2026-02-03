@@ -1,0 +1,140 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background: rgb(3, 3, 124);
+    color: #e5e7eb;
+}
+
+/* Navbar */
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: rgb(22, 22, 156);
+    position: sticky;  
+    top: 0;
+}
+
+.navbar nav a{
+    color: #e5e7eb;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+/* Hero */
+.hero{
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 40px;
+    gap: 40px;
+}
+
+.hero-text h1{
+    color: #f9fafb;
+    font-size: 45px;
+    margin: 20px;
+}
+
+.hero-text h2{
+    color: #d1d5db;
+    margin: 20px;
+    font-size: 35px;
+}
+
+.hero-text p{
+    color: #9ca3af;
+    margin: 20px;
+    font-size: 22px;
+}
+
+.hero-text button{
+    padding: 10px 25px;
+    border: none;
+    background: rgb(22, 22, 156)    ;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 5px;
+    margin: 20px;
+    transition: all 0.3s ease;
+}
+
+.hero-text button:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.8);
+    background: rgb(22, 22, 156);
+}
+
+.hero-text button a{
+    text-decoration: none;
+    color: white;
+}
+
+.hero-img img{
+    width: 500px;
+    background-size: contain;
+    padding-left: 20px;
+}
+
+/* Features */
+.features{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px;
+}
+
+.card{
+    background: rgb(22, 22, 156);
+    padding: 30px;
+    width: 200px;
+    text-align: center;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.card a{
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+}
+
+/* Hover Effect */
+.card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.8);
+    background: rgb(22, 22, 156);
+}
+
+/* Footer */
+footer{
+    text-align: center;
+    padding: 20px;
+    background: rgb(22, 22, 156);
+    color: white;
+    position: sticky;  
+    bottom: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px){
+    .hero{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .features{
+        flex-direction: column;
+        align-items: center;
+    }
+}

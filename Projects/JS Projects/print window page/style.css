@@ -1,0 +1,53 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+body {
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container {
+    background: #ffffff;
+    padding: 40px 60px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+.container p {
+    font-size: 20px;
+    margin-bottom: 25px;
+    color: #333;
+}
+.btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 35px;
+    font-size: 16px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    background: linear-gradient(45deg, #00c6ff, #0072ff);
+    color: white;
+    transition: 0.3s;
+    box-shadow: 0 8px 20px rgba(0, 114, 255, 0.4);
+}
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(0, 114, 255, 0.6);
+}
+/* Print ke time button hide */
+@media print {
+    .btn {
+        display: none;
+    }
+    body {
+        background: white;
+    }
+}
